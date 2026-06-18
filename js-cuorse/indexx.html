@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <script>
+            var submitForm = function (event) {
+                if (event) event.preventDefault()
+                if (document.getElementById('name').value){
+                var nam = document.getElementById('name').value
+                var pass = document.getElementById('password').value
+                console.log('name:' + nam)
+                console.log("password :" + pass)
+                debugger
+                document.getElementsByName('text')[0]. innerHTML='submited !!'
+}            }
+            var birthDate = function (event){
+                console.log('value',event.target.value)
+                console.log('value',new Date (event.target.value))
+            }
+        </script>
+        <style>
+        </style>
+    </head>
+    <body>
+        <p name="text">
+            form :
+        </p>
+        <form onSubmit="submitForm(event)">
+            <input type="text" id="name">
+            name:
+            </input>
+            <br>
+            <input type="password" id="password">
+            password:
+            </input>
+            <br>
+            <input type="date" id="birth" onchange="birthDate(event)">
+            birthday:
+            </input>
+            <br>
+            <button>
+                submit
+            </button>
+        </form>
+    </body>
+</html>
