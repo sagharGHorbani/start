@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="r-p-s.js"></script>
+    <style>
+        body{
+            height: 400px;
+            width: 100%;
+            background-color:black; /* For browsers that do not support gradients */
+            background-image: radial-gradient(closest-corner at 70% 60%, LightCyan,MediumTurquoise, navy);
+            color:white;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+
+        }
+        .scorepanel{
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+        }
+        .view{
+            display: flex;
+            justify-content: center;
+            gap: 50px;
+        }
+        .bs{
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+        }
+        .buttons{
+                background-image: linear-gradient(to bottom right,darkblue ,black );
+                background-repeat:no-repeat;
+                color: white;
+                height: 30px;
+                width: 100px;
+                border-width: 1px;
+                border-radius: 10px;
+            }
+    </style>
+</head>
+<body>
+    <p>rock pepar scisser </p>
+    <div class="scorepanel">
+        <p>you </p> <h4 id="scoreYOU"> 0 </h4>  <h4 id="scoreCPU"> 0 </h4> <p>cpu</p>
+    </div>
+    <div class="view">
+        <h3 id="you">rock </h3>
+        <button type="submit" onclick="war()" class="buttons">war !!</button>
+        <h3 id="cpu">rock </h3>
+    </div>
+
+
+    <div class="bs">
+        <button class="buttons" onclick="setR()" type="button" >rock </button>
+        <button class="buttons" onclick="setP()" type="button" >paper </button>
+        <button class="buttons" onclick="setS()" type="button" >scisser </button>
+    </div><br>
+
+    <h4>winner : <span id="answer"></span></h4>
+</body>
+</html>
